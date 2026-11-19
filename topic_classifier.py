@@ -53,3 +53,23 @@ except Exception:
 # The article text already includes the title and description
 print("Training articles:", len(train_texts))
 print("Testing articles:", len(test_texts))
+
+# Step 2: Look at the dataset
+# Show one article from each news category
+print("\nExample article from each category:")
+
+for number, name in enumerate(CATEGORIES):
+   for i in range(len(train_texts)):
+       if y_train[i] == number:
+           print("\nCategory:", name)
+           print("Article:", train_texts[i][:200])
+           break
+
+# Count how many articles belong to each category
+counts = pd.DataFrame({
+   "Train": np.bincount(y_train, minlength=4),
+   "Test": np.bincount(y_test, minlength=4)
+}, index=CATEGORIES)
+
+print("\nNumber of articles per category:")
+print(counts)
