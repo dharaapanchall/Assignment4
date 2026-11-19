@@ -155,3 +155,76 @@ def train_and_evaluate(name, vectorizer):
    print("Time:", round(result["seconds"], 2), "seconds")
 
    return result
+
+# Step 5: Compare four configurations
+# Compare CountVectorizer and TF-IDF
+# Each one is tested with and without stop words
+configs = [
+   ("CountVectorizer, no stop-word removal",
+    CountVectorizer(max_features=MAX_FEATURES)),
+
+   ("TfidfVectorizer, no stop-word removal",
+    TfidfVectorizer(max_features=MAX_FEATURES)),
+
+   ("CountVectorizer, stop-word removal",
+    CountVectorizer(max_features=MAX_FEATURES, stop_words="english")),
+
+   ("TfidfVectorizer, stop-word removal",
+    TfidfVectorizer(max_features=MAX_FEATURES, stop_words="english"))
+]
+
+# Train each model and store its results
+results = []
+
+for name, vectorizer in configs:
+   result = train_and_evaluate(name, vectorizer)
+   results.append(result)
+
+# Step 6: Evaluate the CountVectorizer MLP
+# The first model uses CountVectorizer without removing stop words
+first = results[0]
+
+
+print("\nITEM 2: MLP Results")
+
+
+# Print the model settings
+print("Input features:", MAX_FEATURES)
+print("Hidden layers: 1")
+print("Neurons: 128")
+print("Activation: ReLU")
+print("Optimizer: Adam")
+print("Loss function: Cross-entropy")
+print("Learning rate: 0.001")
+print("Batch size: 128")
+print("Maximum epochs: 15")
+print("Epochs completed:", first["epochs"])
+
+
+print("\nTest Accuracy:", round(first["accuracy"], 4))
+print("Macro Precision:", round(first["macro_precision"], 4))
+
+# Create the confusion matrix
+# Rows are actual categories and columns are predictions
+matrix = confusion_matrix(y_test, first["y_pred"])
+matrix_table = pd.DataFrame(
+   matrix,
+   index=CATEGORIES,
+   columns=CATEGORIES
+)
+
+print("\nConfusion Matrix:")
+print(matrix_table)
+
+# Find three articles that were classified incorrectly
+wrong = np.where(first["y_pred"] != y_test)[0]
+
+# Choose three random mistakes
+picked = np.random.RandomState(SEED).choice(wrong, 3, replace=False)
+
+print("\nThree Misclassified Articles:")
+
+for i in picked:
+   print("\nTrue Category:", CATEGORIES[y_test[i]])
+   print("Predicted Category:", CATEGORIES[first["y_pred"][i]])
+   print("Article:", test_texts[i][:300])
