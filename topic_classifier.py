@@ -13,7 +13,6 @@ from sklearn.feature_extraction.text import CountVectorizer, TfidfVectorizer
 from sklearn.neural_network import MLPClassifier
 from sklearn.metrics import accuracy_score, precision_score, confusion_matrix
 
-
 # The four news categories
 CATEGORIES = ["World", "Sports", "Business", "Sci/Tech"]
 
@@ -100,3 +99,59 @@ print("\nTraining DTM shape:", dtm_train.shape)
 print("Non-zero cells:", nonzero_cells)
 print("Sparsity:", round(sparsity, 4), "%")
 print("Training TF-IDF shape:", tfidf_train.shape)
+
+# Step 4: Train and test the MLP model
+# This function trains a model and checks how well it works
+def train_and_evaluate(name, vectorizer):
+
+   print("\nTraining:", name)
+
+   # Convert articles into numerical features
+   X_train = vectorizer.fit_transform(train_texts)
+   X_test = vectorizer.transform(test_texts)
+
+   # Create the MLP neural network
+   # Use the same settings for all four models
+   mlp = MLPClassifier(
+       hidden_layer_sizes=(128,),  # One hidden layer with 128 neurons
+       activation="relu",          # Activation function
+       solver="adam",              # Optimizer
+       learning_rate_init=0.001,   # Learning rate
+       batch_size=128,             # Number of articles per batch
+       max_iter=15,                # Maximum training iterations
+       early_stopping=True,        # Stop if validation stops improving
+       validation_fraction=0.1,    # Use 10% of training data for validation
+       n_iter_no_change=2,         # Stop after 2 rounds without improvement
+       random_state=SEED
+   )
+
+   # Start timing the training
+   start = time.time()
+   # Train the model
+   mlp.fit(X_train, y_train)
+   # Predict categories for the test articles
+   y_pred = mlp.predict(X_test)
+
+   # Calculate accuracy and precision
+   accuracy = accuracy_score(y_test, y_pred)
+   precision = precision_score(y_test, y_pred, average="macro")
+
+   # Save the results
+   result = {
+       "name": name,
+       "vectorizer": vectorizer,
+       "mlp": mlp,
+       "y_pred": y_pred,
+       "accuracy": accuracy,
+       "macro_precision": precision,
+       "val_score": mlp.best_validation_score_,
+       "epochs": mlp.n_iter_,
+       "seconds": time.time() - start
+   }
+
+   print("Epochs:", mlp.n_iter_)
+   print("Accuracy:", round(accuracy, 4))
+   print("Macro Precision:", round(precision, 4))
+   print("Time:", round(result["seconds"], 2), "seconds")
+
+   return result
