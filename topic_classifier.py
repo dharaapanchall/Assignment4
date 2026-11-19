@@ -228,3 +228,47 @@ for i in picked:
    print("\nTrue Category:", CATEGORIES[y_test[i]])
    print("Predicted Category:", CATEGORIES[first["y_pred"][i]])
    print("Article:", test_texts[i][:300])
+
+# Step 7: Show the comparison results
+# Put all four model results into one table
+summary = pd.DataFrame({
+   "Configuration": [r["name"] for r in results],
+   "Test Accuracy": [round(r["accuracy"], 4) for r in results],
+   "Macro Precision": [round(r["macro_precision"], 4) for r in results],
+   "Validation Score": [round(r["val_score"], 4) for r in results]
+})
+print("\nITEM 3: Model Comparison")
+print(summary.to_string(index=False))
+
+# Choose the best model using validation accuracy
+# We do not use test accuracy to choose the model
+best = max(results, key=lambda r: r["val_score"])
+
+print("\nBest Model:", best["name"])
+
+# Show the confusion matrix for the selected model
+best_matrix = confusion_matrix(y_test, best["y_pred"])
+
+best_matrix_table = pd.DataFrame(
+   best_matrix,
+   index=CATEGORIES,
+   columns=CATEGORIES
+)
+
+print("\nBest Model Confusion Matrix:")
+print(best_matrix_table)
+
+# Step 8: Save the results
+# Create a folder for the saved files
+os.makedirs("artifacts", exist_ok=True)
+
+# Save the best model so we can use it in Part 2
+joblib.dump({
+   "name": best["name"],
+   "vectorizer": best["vectorizer"],
+   "mlp": best["mlp"]
+}, "artifacts/best_model.joblib")
+
+# Save the comparison table as a CSV file
+summary.to_csv("artifacts/part1_summary.csv", index=False)
+print("\nModel and results saved successfully!")

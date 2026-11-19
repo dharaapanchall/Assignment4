@@ -1,0 +1,5 @@
+Configuration,Test Accuracy,Macro Precision,Validation Score
+"CountVectorizer, no stop-word removal",0.9196,0.9197,0.9217
+"TfidfVectorizer, no stop-word removal",0.9203,0.9202,0.9243
+"CountVectorizer, stop-word removal",0.9189,0.9189,0.9239
+"TfidfVectorizer, stop-word removal",0.9184,0.9184,0.9254
