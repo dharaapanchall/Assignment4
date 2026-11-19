@@ -73,3 +73,30 @@ counts = pd.DataFrame({
 
 print("\nNumber of articles per category:")
 print(counts)
+
+# Step 3: Convert text into numbers
+# CountVectorizer counts how many times words appear
+count_full = CountVectorizer()
+
+# Learn the words from training articles
+dtm_train = count_full.fit_transform(train_texts)
+
+# Use the same words for testing articles
+dtm_test = count_full.transform(test_texts)
+
+# TF-IDF gives words weights based on their importance
+tfidf_full = TfidfVectorizer()
+
+tfidf_train = tfidf_full.fit_transform(train_texts)
+tfidf_test = tfidf_full.transform(test_texts)
+
+# Calculate sparsity of the document-term matrix
+# Sparsity tells us how many cells contain zero
+total_cells = dtm_train.shape[0] * dtm_train.shape[1]
+nonzero_cells = dtm_train.nnz
+sparsity = (1 - nonzero_cells / total_cells) * 100
+
+print("\nTraining DTM shape:", dtm_train.shape)
+print("Non-zero cells:", nonzero_cells)
+print("Sparsity:", round(sparsity, 4), "%")
+print("Training TF-IDF shape:", tfidf_train.shape)
