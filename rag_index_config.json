@@ -1,0 +1,7 @@
+{
+  "pdf_sha256": "1d93dbdf0dac2bf536a7bb72717ac303d036081500183c1935a9be461cc061af",
+  "chunk_size": 800,
+  "chunk_overlap": 150,
+  "embedding_method": "Chroma default (all-MiniLM-L6-v2 ONNX)",
+  "collection_name": "cpsc254_syllabus"
+}

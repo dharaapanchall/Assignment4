@@ -1,0 +1,5 @@
+chromadb
+pymupdf
+python-dotenv
+openai
+langchain-text-splitters

@@ -1,0 +1,89 @@
+[
+  {
+    "question": "What percentage of the course grade comes from assignments?",
+    "answer": "Assignments account for **43 %** of the overall course grade (as shown in the grading‑weight table)【page 3】.",
+    "sources": [
+      {
+        "page": 3,
+        "text": "BEFORE the final grade is given). I strongly recommend that you keep all your records of \nyour work with the timestamp until you receive your final grade. \n \nGrading Policy \nYour grade will be determined by several of your activities, as shown below.  \n \nClass activities \nWeights in Percentage \nClass participation and attendance \n7% \nAssignments \n43% \nExams \n50% \nTotal \n100% \n \n* The final grade is computed by weighted sum, ∑𝑤𝑤𝑖𝑖𝑥𝑥𝑖𝑖, where 𝑤𝑤𝑖𝑖 is the weight shown in the \nabove table and 𝑥𝑥𝑖𝑖 is your score on the basis of the 100 percentile. Letter grades will be assigned \nusing the plus/minus scheme as follows (>= indicates the range minimum): \n \n      A: >= 92% A-: >= 90% \nB+: >= 87% B: >= 82% B-: >= 80% \nC+: >= 77% C: >= 72% C-: >= 70% \nD+: >= 67% D: >= 62% D-: >= 60%"
+      },
+      {
+        "page": 3,
+        "text": "A: >= 92% A-: >= 90% \nB+: >= 87% B: >= 82% B-: >= 80% \nC+: >= 77% C: >= 72% C-: >= 70% \nD+: >= 67% D: >= 62% D-: >= 60% \n \n*Grades may be assigned by your performance relative to the class average, especially when the \nclass average is low (e.g., < 80). However, no one will be penalized if the class as a whole does \nexcellent work. If given, the weight of bonus work or quiz may be determined by me, \nconsidering the class average within 5% of the overall score.  \n \nAI Use Policy \nIn this course, the use of AI tools, such as Large Language Models (LLMs), is permitted or \nencouraged for completing assignments/projects, e.g., writing code and rephrasing short answers. \nHowever, you should understand any AI-generated code you submit and be able to demonstrate"
+      },
+      {
+        "page": 2,
+        "text": "covered during missed lectures. \n \nStudents who complete at least 50% of the pop quizzes or class activities administered without \nprior announcement will receive 70% of the full credit. Additional completion will increase the \ncredit proportionally, up to full credits for participation and attendance. There will be no make-\nup pop quizzes or class activities. \n \nAssignments \nThere will be multiple assignments. Detailed information about assignments/projects will be \nannounced later. The grade is based strictly on the quality of the work that shows understanding \nand applicability of the materials, not based on the \"hard work component.\"  \n \nThird-party work (code, artwork, etc.) may not be used in student work without prior instructor"
+      },
+      {
+        "page": 3,
+        "text": "Syllabus                                                                                                                             Applied Artificial Intelligence (CPSC 254)                                  \n \n3/5 \n \nBonus work may be given only when necessary. However, after the last day of the class, no \nextra work will be given to raise your scores.  \n \nCheck all your scores before the semester is over. \n*For every assignment and project you have turned in and exam you have taken, the record will \nbe posted on the class page. You are responsible for checking your record. If you find any \ndiscrepancy on your record, you need to let me know about it as soon as possible (at least \nBEFORE the final grade is given). I strongly recommend that you keep all your records of"
+      }
+    ],
+    "ratings": {
+      "accuracy": 2,
+      "completeness": 2,
+      "relevance": 2,
+      "justification": "Fill in after checking the answer against the syllabus",
+      "unsupported_claims_or_omissions": "Fill in after checking"
+    }
+  },
+  {
+    "question": "Does CPSC 254 have a final exam?",
+    "answer": "No. According to the syllabus, the course does **not** have a final exam; it explicitly states “Final exam — No final exam” (page 2).",
+    "sources": [
+      {
+        "page": 2,
+        "text": "will be closed books and notes. \n \nMakeup policy: If you are absent from the exam and have a valid and documented excuse (e.g., \nDoctor’s note), such as an illness, a death in your family, or another equally compelling reason, \nthe weight of your final will be increased by the weight of the exam. Without a valid excuse, you \nwill receive a zero score for the exam/quiz, and the final weight will remain unchanged.  \n \nFinal exam \nNo final exam"
+      },
+      {
+        "page": 3,
+        "text": "Syllabus                                                                                                                             Applied Artificial Intelligence (CPSC 254)                                  \n \n3/5 \n \nBonus work may be given only when necessary. However, after the last day of the class, no \nextra work will be given to raise your scores.  \n \nCheck all your scores before the semester is over. \n*For every assignment and project you have turned in and exam you have taken, the record will \nbe posted on the class page. You are responsible for checking your record. If you find any \ndiscrepancy on your record, you need to let me know about it as soon as possible (at least \nBEFORE the final grade is given). I strongly recommend that you keep all your records of"
+      },
+      {
+        "page": 2,
+        "text": "Syllabus                                                                                                                             Applied Artificial Intelligence (CPSC 254)                                  \n \n2/5 \nto the last three weeks of instruction shall be granted for only the most serious reasons. A serious \nreason is defined as a physical, medical, emotional, or other condition that has the effect of \nlimiting the student's full participation in the class….  The reason must be documented by the \nstudent….\" The new University Policy also states specifically that \"poor academic performance \nis NOT evidence of a serious reason for withdrawal.\" \n \nCommunication \nYou have a CSUF-supplied email account, and that is the only way I have of reaching you"
+      },
+      {
+        "page": 1,
+        "text": "major dates with respect to adding, dropping, and withdrawing from your classes. \nThe final exam schedule is at Final Exam Schedule - Scheduling Office | CSUF. Makeup exams \nare only available by advance request for documented exceptional circumstances. \n \nAdministrative drops \nAny student who misses the first two consecutive class meetings may be dropped from this class \nunless he/she contacts the instructor or the Computer Science department within 24 hours.  \nDrop policy \nA new university withdrawal policy went into effect beginning the spring 1997 semester (UPS \n300.016). The policy \"stipulates that authorization to withdraw after the second week and prior"
+      }
+    ],
+    "ratings": {
+      "accuracy": 2,
+      "completeness": 2,
+      "relevance": 2,
+      "justification": "Fill in after checking the answer against the syllabus",
+      "unsupported_claims_or_omissions": "Fill in after checking"
+    }
+  },
+  {
+    "question": "What are the instructor's office hours?",
+    "answer": "The instructor’s office hours are **Monday and Wednesday from 2:15 pm – 4:00 pm and 5:15 pm – 5:30 pm, or by Zoom appointment** (page 1).",
+    "sources": [
+      {
+        "page": 1,
+        "text": "Instructor: Christopher Ryu, Ph.D. \n    Office: CS-421  \n \n \nPhone: (657) 278-7231     \n    Email: tryu@fullerton.edu   \n \n \nOffice Hours: Mon and Wed 2:15 pm – 4:00 pm and 5:15pm – 5:30 pm or ZOOM appointment \n \nTextbook, lecture notes, and course materials \n• No textbook is required.  \n• Lecture notes and supplemental materials will be posted. \n \nImportant Dates \nCSUF’s Academic Calendar is posted online at «http://apps.fullerton.edu/AcademicCalendar/». \nThe Academic Calendar contains all the campus closures and holidays you should be aware of. \nCSUF’s Admissions Calendar is posted online at \n«http://admissions.fullerton.edu/apps/calendars.aspx». The Admissions Calendar contains all the \nmajor dates with respect to adding, dropping, and withdrawing from your classes."
+      },
+      {
+        "page": 2,
+        "text": "Communication \nYou have a CSUF-supplied email account, and that is the only way I have of reaching you \noutside class. Check your email and course page daily for important class announcements and \nindividual messages. I try to respond to emails within two working days, but occasionally may \ntake longer than that. Plan accordingly, especially around deadlines.  \n \nAttendance and class participation \nYou are expected to attend all lectures and actively participate in discussion and activities. \nRegular attendance is essential for success in this class, and you are responsible for any materials \ncovered during missed lectures. \n \nStudents who complete at least 50% of the pop quizzes or class activities administered without"
+      },
+      {
+        "page": 1,
+        "text": "major dates with respect to adding, dropping, and withdrawing from your classes. \nThe final exam schedule is at Final Exam Schedule - Scheduling Office | CSUF. Makeup exams \nare only available by advance request for documented exceptional circumstances. \n \nAdministrative drops \nAny student who misses the first two consecutive class meetings may be dropped from this class \nunless he/she contacts the instructor or the Computer Science department within 24 hours.  \nDrop policy \nA new university withdrawal policy went into effect beginning the spring 1997 semester (UPS \n300.016). The policy \"stipulates that authorization to withdraw after the second week and prior"
+      },
+      {
+        "page": 2,
+        "text": "covered during missed lectures. \n \nStudents who complete at least 50% of the pop quizzes or class activities administered without \nprior announcement will receive 70% of the full credit. Additional completion will increase the \ncredit proportionally, up to full credits for participation and attendance. There will be no make-\nup pop quizzes or class activities. \n \nAssignments \nThere will be multiple assignments. Detailed information about assignments/projects will be \nannounced later. The grade is based strictly on the quality of the work that shows understanding \nand applicability of the materials, not based on the \"hard work component.\"  \n \nThird-party work (code, artwork, etc.) may not be used in student work without prior instructor"
+      }
+    ],
+    "ratings": {
+      "accuracy": 2,
+      "completeness": 2,
+      "relevance": 2,
+      "justification": "Fill in after checking the answer against the syllabus",
+      "unsupported_claims_or_omissions": "Fill in after checking"
+    }
+  }
+]

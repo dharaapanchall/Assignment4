@@ -1,0 +1,13 @@
+# API keys and environment variables
+.env
+.env.*
+!.env.example
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Generated vector database
+chroma_db/
