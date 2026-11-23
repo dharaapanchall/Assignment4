@@ -1,0 +1,263 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+System prompt:
+You are a news classification agent.
+Classify the article into exactly ONE of these categories:
+
+- World: international news, politics, government, conflicts, diplomacy
+- Sports: sports events, teams, athletes, competitions
+- Business: companies, markets, economy, finance, trade, earnings
+- Sci/Tech: science, technology, computing, internet, space, health research
+
+Respond with ONLY a JSON object with these two fields:
+{"category": "<category>", "justification": "<short reason>"}
+
+The category must be one of: World, Sports, Business, Sci/Tech.
+Keep the justification to one short sentence (25 words or less).
+Do not include step-by-step reasoning.
+
+User template: Article: {article} 
+
+Testing with 200 articles (seed=42)
+Category counts: {'World': np.int64(50), 'Sports': np.int64(50), 'Business': np.int64(50), 'Sci/Tech': np.int64(50)}
+
+Part 1 model (TfidfVectorizer, stop-word removal): accuracy=0.8900, time=0.015s
+[1/200] true=Sci/Tech agent=Business mlp=Business 0.90s
+[2/200] true=Sci/Tech agent=Business mlp=Business 0.85s
+[3/200] true=Sci/Tech agent=Sci/Tech mlp=Sci/Tech 1.23s
+[4/200] true=Business agent=Business mlp=Business 0.89s
+[5/200] true=Business agent=Business mlp=Business 0.66s
+[6/200] true=World    agent=World    mlp=World    0.72s
+[7/200] true=Sports   agent=Sports   mlp=Sports   0.64s
+[8/200] true=Business agent=Business mlp=Business 0.95s
+[9/200] true=Sports   agent=Sports   mlp=Sports   0.61s
+[10/200] true=World    agent=World    mlp=World    0.86s
+[11/200] true=World    agent=World    mlp=World    0.69s
+[12/200] true=World    agent=World    mlp=World    0.86s
+[13/200] true=Sci/Tech agent=Sci/Tech mlp=Sci/Tech 0.68s
+[14/200] true=World    agent=Business mlp=World    0.94s
+[15/200] true=Sports   agent=Sports   mlp=Sports   0.63s
+[16/200] true=Sci/Tech agent=World    mlp=Sci/Tech 1.91s
+[17/200] true=Sci/Tech agent=World    mlp=Sci/Tech 1.05s
+[18/200] true=Sci/Tech agent=Business mlp=Sci/Tech 0.91s
+[19/200] true=Sports   agent=Sports   mlp=Sports   0.98s
+[20/200] true=Sports   agent=Sports   mlp=Sports   1.43s
+[21/200] true=Sports   agent=Sports   mlp=Sports   0.59s
+[22/200] true=World    agent=World    mlp=World    0.65s
+[23/200] true=Sports   agent=Sports   mlp=Sports   0.67s
+[24/200] true=Business agent=Business mlp=Sci/Tech 0.95s
+[25/200] true=World    agent=Business mlp=Business 0.72s
+[26/200] true=Sports   agent=Sports   mlp=Sports   0.63s
+[27/200] true=World    agent=World    mlp=World    0.56s
+[28/200] true=Sci/Tech agent=World    mlp=World    1.32s
+[29/200] true=Sci/Tech agent=Sci/Tech mlp=Sci/Tech 1.12s
+[30/200] true=Business agent=Business mlp=Business 0.83s
+[31/200] true=Sports   agent=Sports   mlp=Sports   0.72s
+[32/200] true=Business agent=Business mlp=Business 0.65s
+[33/200] true=World    agent=World    mlp=World    0.71s
+[34/200] true=World    agent=World    mlp=World    0.70s
+[35/200] true=Sci/Tech agent=Sci/Tech mlp=Sci/Tech 0.70s
+[36/200] true=Business agent=Business mlp=Business 0.58s
+[37/200] true=Business agent=Business mlp=Business 0.62s
+[38/200] true=World    agent=World    mlp=World    0.65s
+[39/200] true=Business agent=Business mlp=Business 0.69s
+[40/200] true=Sports   agent=Business mlp=Business 0.83s
+[41/200] true=Sports   agent=Sports   mlp=Sports   0.66s
+[42/200] true=World    agent=World    mlp=World    0.59s
+[43/200] true=Sports   agent=Sports   mlp=Sports   0.60s
+[44/200] true=Business agent=Business mlp=Business 0.69s
+[45/200] true=Sci/Tech agent=Business mlp=Sci/Tech 0.70s
+[46/200] true=Sports   agent=Sports   mlp=Sports   0.58s
+[47/200] true=Sci/Tech agent=World    mlp=Sci/Tech 0.93s
+[48/200] true=Sci/Tech agent=Business mlp=Sci/Tech 0.82s
+[49/200] true=World    agent=World    mlp=World    0.64s
+[50/200] true=Business agent=Business mlp=Business 0.78s
+[51/200] true=Sci/Tech agent=Sci/Tech mlp=Sci/Tech 0.59s
+[52/200] true=Business agent=Business mlp=Business 0.64s
+[53/200] true=Sci/Tech agent=Sci/Tech mlp=Sci/Tech 0.67s
+[54/200] true=Sports   agent=Sports   mlp=Sports   0.96s
+[55/200] true=World    agent=World    mlp=World    0.60s
+[56/200] true=World    agent=Business mlp=Business 0.81s
+[57/200] true=World    agent=World    mlp=World    0.82s
+[58/200] true=World    agent=World    mlp=World    0.57s
+[59/200] true=Business agent=Business mlp=Sci/Tech 0.85s
+[60/200] true=Sports   agent=Sports   mlp=Sports   0.64s
+[61/200] true=World    agent=World    mlp=World    0.68s
+[62/200] true=Business agent=Business mlp=Business 0.62s
+[63/200] true=Sci/Tech agent=Sci/Tech mlp=Sci/Tech 0.63s
+[64/200] true=Business agent=Business mlp=Business 0.77s
+[65/200] true=Business agent=Business mlp=Business 0.62s
+[66/200] true=Sports   agent=Sports   mlp=Sports   0.62s
+[67/200] true=Sports   agent=Sports   mlp=Sports   0.62s
+[68/200] true=Sci/Tech agent=Sci/Tech mlp=Sci/Tech 1.13s
+[69/200] true=Sci/Tech agent=Sci/Tech mlp=Sci/Tech 0.56s
+[70/200] true=Sports   agent=Sports   mlp=Sports   0.61s
+[71/200] true=Sci/Tech agent=Sci/Tech mlp=Sci/Tech 0.59s
+[72/200] true=Business agent=Business mlp=Business 0.66s
+[73/200] true=Sci/Tech agent=Business mlp=Sci/Tech 0.62s
+[74/200] true=Business agent=Business mlp=Business 0.75s
+[75/200] true=Sports   agent=Sports   mlp=Sports   0.57s
+[76/200] true=Sports   agent=Sports   mlp=Sports   0.57s
+[77/200] true=Sports   agent=Sports   mlp=Sports   0.58s
+[78/200] true=Business agent=Sci/Tech mlp=Sci/Tech 0.65s
+[79/200] true=Business agent=Business mlp=Business 0.67s
+[80/200] true=Sci/Tech agent=Business mlp=Sci/Tech 0.73s
+[81/200] true=Business agent=Business mlp=Business 0.62s
+[82/200] true=Business agent=Sports   mlp=Sports   0.95s
+[83/200] true=Sports   agent=Sports   mlp=Sports   0.52s
+[84/200] true=Sci/Tech agent=Sci/Tech mlp=Sci/Tech 0.58s
+[85/200] true=Business agent=Business mlp=Business 1.01s
+[86/200] true=Sports   agent=Sports   mlp=Sports   0.64s
+[87/200] true=Sports   agent=Sports   mlp=Sports   0.64s
+[88/200] true=Business agent=Business mlp=Business 1.08s
+[89/200] true=World    agent=World    mlp=World    0.73s
+[90/200] true=Sports   agent=Sports   mlp=Sports   0.60s
+[91/200] true=World    agent=Sports   mlp=Sports   0.55s
+[92/200] true=Business agent=Business mlp=Business 0.79s
+[93/200] true=World    agent=World    mlp=World    0.92s
+[94/200] true=Sports   agent=Sports   mlp=Sports   0.62s
+[95/200] true=World    agent=World    mlp=World    0.92s
+[96/200] true=Sci/Tech agent=Sci/Tech mlp=Sci/Tech 0.61s
+[97/200] true=Business agent=Business mlp=Business 0.74s
+[98/200] true=World    agent=World    mlp=World    0.64s
+[99/200] true=Sports   agent=Sports   mlp=Sports   0.52s
+[100/200] true=World    agent=World    mlp=World    0.74s
+[101/200] true=Business agent=Business mlp=Business 0.55s
+[102/200] true=Business agent=Business mlp=Business 0.67s
+[103/200] true=Sci/Tech agent=Sci/Tech mlp=Sci/Tech 0.67s
+[104/200] true=Sci/Tech agent=Business mlp=Sci/Tech 1.04s
+[105/200] true=Sports   agent=Sports   mlp=Sports   0.74s
+[106/200] true=World    agent=World    mlp=World    0.66s
+[107/200] true=World    agent=World    mlp=World    0.85s
+[108/200] true=Sports   agent=Sports   mlp=Sports   0.51s
+[109/200] true=Business agent=Business mlp=Business 0.72s
+[110/200] true=World    agent=World    mlp=World    1.36s
+[111/200] true=Business agent=Sci/Tech mlp=Sci/Tech 0.66s
+[112/200] true=Sci/Tech agent=Sci/Tech mlp=Sci/Tech 0.75s
+[113/200] true=Sports   agent=Sports   mlp=Sports   0.95s
+[114/200] true=Sports   agent=Sports   mlp=Sports   0.57s
+[115/200] true=Sports   agent=Sports   mlp=Sports   0.62s
+[116/200] true=World    agent=World    mlp=World    0.68s
+[117/200] true=World    agent=World    mlp=Sci/Tech 1.30s
+[118/200] true=World    agent=World    mlp=World    0.72s
+[119/200] true=Sci/Tech agent=Sci/Tech mlp=Sci/Tech 0.97s
+[120/200] true=World    agent=World    mlp=World    0.81s
+[121/200] true=Business agent=Business mlp=Business 0.63s
+[122/200] true=Sci/Tech agent=Business mlp=Business 0.87s
+[123/200] true=World    agent=World    mlp=World    0.73s
+[124/200] true=Sci/Tech agent=Sci/Tech mlp=Sci/Tech 0.87s
+[125/200] true=Sci/Tech agent=Sci/Tech mlp=Sports   0.97s
+[126/200] true=Sports   agent=Sports   mlp=Sports   0.57s
+[127/200] true=Business agent=Business mlp=Sci/Tech 0.91s
+[128/200] true=Business agent=Business mlp=Business 1.19s
+[129/200] true=World    agent=World    mlp=World    0.66s
+[130/200] true=Sci/Tech agent=Sci/Tech mlp=Sci/Tech 1.23s
+[131/200] true=Business agent=Business mlp=Business 0.69s
+[132/200] true=Business agent=Business mlp=Business 0.65s
+[133/200] true=World    agent=World    mlp=World    1.21s
+[134/200] true=Business agent=Business mlp=Business 0.99s
+[135/200] true=Business agent=Business mlp=Business 0.62s
+[136/200] true=Business agent=Business mlp=Business 0.73s
+[137/200] true=World    agent=World    mlp=World    0.61s
+[138/200] true=World    agent=World    mlp=World    0.67s
+[139/200] true=Sports   agent=Sports   mlp=Sports   1.05s
+[140/200] true=World    agent=World    mlp=World    0.80s
+[141/200] true=Sports   agent=Sports   mlp=Sports   0.60s
+[142/200] true=Sci/Tech agent=Sci/Tech mlp=Sci/Tech 0.61s
+[143/200] true=Sports   agent=Sports   mlp=Sports   0.60s
+[144/200] true=Sci/Tech agent=Business mlp=Business 0.67s
+[145/200] true=Business agent=Business mlp=Business 0.61s
+[146/200] true=Sports   agent=World    mlp=Sports   0.87s
+[147/200] true=Sci/Tech agent=Sci/Tech mlp=Sci/Tech 1.46s
+[148/200] true=Sci/Tech agent=Sci/Tech mlp=Sci/Tech 0.59s
+[149/200] true=Sci/Tech agent=Sci/Tech mlp=Sci/Tech 0.70s
+[150/200] true=Business agent=Business mlp=Business 0.72s
+[151/200] true=Sci/Tech agent=Sci/Tech mlp=Sci/Tech 1.17s
+[152/200] true=Sci/Tech agent=Business mlp=World    1.59s
+[153/200] true=World    agent=World    mlp=World    0.68s
+[154/200] true=Business agent=Business mlp=Business 0.69s
+[155/200] true=Sci/Tech agent=Business mlp=Sci/Tech 0.80s
+[156/200] true=Sports   agent=Sports   mlp=Sports   0.51s
+[157/200] true=World    agent=World    mlp=World    0.74s
+[158/200] true=World    agent=World    mlp=World    0.64s
+[159/200] true=Sci/Tech agent=Sci/Tech mlp=Sci/Tech 0.71s
+[160/200] true=Sports   agent=Sports   mlp=Sports   0.52s
+[161/200] true=Business agent=Business mlp=Sci/Tech 0.57s
+[162/200] true=Business agent=Business mlp=Business 0.64s
+[163/200] true=Sci/Tech agent=Business mlp=Sci/Tech 1.50s
+[164/200] true=Sports   agent=Sports   mlp=Sports   0.60s
+[165/200] true=Business agent=Business mlp=Business 1.03s
+[166/200] true=World    agent=World    mlp=World    1.11s
+[167/200] true=World    agent=World    mlp=World    0.75s
+[168/200] true=Sports   agent=Sports   mlp=Sports   0.69s
+[169/200] true=Sports   agent=Sports   mlp=Sports   0.65s
+[170/200] true=World    agent=World    mlp=World    0.70s
+[171/200] true=World    agent=World    mlp=World    0.75s
+[172/200] true=Sci/Tech agent=Sci/Tech mlp=Sci/Tech 0.71s
+[173/200] true=Sci/Tech agent=Sci/Tech mlp=Sci/Tech 0.65s
+[174/200] true=Business agent=Business mlp=Business 0.70s
+[175/200] true=World    agent=Business mlp=Business 0.67s
+[176/200] true=Sci/Tech agent=Sci/Tech mlp=Sci/Tech 0.92s
+[177/200] true=World    agent=Sci/Tech mlp=Sports   1.25s
+[178/200] true=Sports   agent=Sports   mlp=Sports   0.60s
+[179/200] true=Business agent=Business mlp=Business 0.72s
+[180/200] true=World    agent=World    mlp=World    0.64s
+[181/200] true=Sports   agent=Sports   mlp=Sports   0.63s
+[182/200] true=Sports   agent=Sports   mlp=Sports   0.66s
+[183/200] true=World    agent=World    mlp=World    0.80s
+[184/200] true=Sci/Tech agent=Sci/Tech mlp=Sci/Tech 0.69s
+[185/200] true=Sci/Tech agent=Sci/Tech mlp=Sci/Tech 0.65s
+[186/200] true=Business agent=Business mlp=Business 0.66s
+[187/200] true=Sci/Tech agent=Business mlp=Sci/Tech 0.86s
+[188/200] true=Sports   agent=Sports   mlp=Sports   0.57s
+[189/200] true=Sci/Tech agent=Sci/Tech mlp=Sci/Tech 0.60s
+[190/200] true=Sci/Tech agent=World    mlp=Sci/Tech 1.29s
+[191/200] true=World    agent=World    mlp=World    0.68s
+[192/200] true=Sports   agent=Sports   mlp=Sports   0.63s
+[193/200] true=World    agent=World    mlp=World    0.70s
+[194/200] true=Sports   agent=Sports   mlp=Sports   0.50s
+[195/200] true=Business agent=Business mlp=Business 0.60s
+[196/200] true=Business agent=Business mlp=Business 0.75s
+[197/200] true=Sci/Tech agent=World    mlp=Sci/Tech 0.94s
+[198/200] true=Sports   agent=Sports   mlp=Sports   0.75s
+[199/200] true=Business agent=Sci/Tech mlp=Sci/Tech 1.24s
+[200/200] true=Sports   agent=Sports   mlp=Sports   0.64s
+
+=== Part 2 Comparison ===
+                                  Method            Training data  Sample size  Accuracy  Avg latency / example (s)  Total eval time (s)                              Cost / resources                                                Limitations
+MLP (TfidfVectorizer, stop-word removal) 120,000 labeled articles          200      0.89                    0.00007                0.015            Local CPU; free; one-time training Requires labeled data; ignores word order; no explanations
+    LangChain agent (gpt-oss, zero-shot)       0 labeled examples          200      0.84                    0.76900              153.800 NRP hosted model; no per-token student charge      Slower; depends on network; may return invalid output
+
+Invalid agent responses: 0
+Responses that needed a retry: 0
+Agent latency: mean=0.77s, median=0.69s, max=1.91s
+
+Agent Confusion Matrix (rows=true, columns=predicted):
+          World  Sports  Business  Sci/Tech
+World        44       1         4         1
+Sports        1      48         1         0
+Business      0       1        46         3
+Sci/Tech      6       0        14        30
+
+Some incorrect predictions:
+
+True: Sci/Tech | Agent: Business | MLP: Business
+Article: Some People Not Eligible to Get in on Google IPO Google has billed its IPO as a way for everyday people to get in on the process, denying Wall Street the usual stranglehold it's had on IPOs. Public bi
+Justification: The article discusses Google's IPO process and public participation, focusing on financial market aspects.
+
+True: Sci/Tech | Agent: Business | MLP: Business
+Article: Rivals Try to Turn Tables on Charles Schwab By MICHAEL LIEDTKE     SAN FRANCISCO (AP) -- With its low prices and iconoclastic attitude, discount stock broker Charles Schwab Corp. (SCH) represented an 
+Justification: Focuses on Charles Schwab and competition in the brokerage/financial services sector.
+
+True: World | Agent: Business | MLP: World
+Article: Update 1: Passengers Stranded by Canceled Flights Thousands of disgruntled vacationers were stranded at Heathrow Airport Tuesday after British Airways canceled scores of flights because of staff short
+Justification: Reports airline operational cancellations affecting passengers, highlighting company and economic impact.
+
+True: Sci/Tech | Agent: World | MLP: Sci/Tech
+Article: EPA: U.S. Waterways Contain Polluted Fish (AP) AP - One of every three lakes in the United States, and nearly one-quarter of the nation's rivers contain enough pollution that people should limit or av
+Justification: EPA report highlights government-identified pollution in U.S. lakes and rivers affecting fish consumption.
+
+True: Sci/Tech | Agent: World | MLP: Sci/Tech
+Article: Barents Sea Under Threat from Fishing, Oil (Reuters) Reuters - The Arctic Barents Sea is\under threat from overfishing, oil and gas exploration and\Soviet-era radioactive waste, the U.N. Environment P
+Justification: Discusses international environmental threats in the Arctic involving fishing, oil, and radioactive waste.
+
+Saved results to artifacts/

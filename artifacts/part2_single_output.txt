@@ -1,0 +1,23 @@
+System prompt:
+You are a news classification agent.
+Classify the article into exactly ONE of these categories:
+
+- World: international news, politics, government, conflicts, diplomacy
+- Sports: sports events, teams, athletes, competitions
+- Business: companies, markets, economy, finance, trade, earnings
+- Sci/Tech: science, technology, computing, internet, space, health research
+
+Respond with ONLY a JSON object with these two fields:
+{"category": "<category>", "justification": "<short reason>"}
+
+The category must be one of: World, Sports, Business, Sci/Tech.
+Keep the justification to one short sentence (25 words or less).
+Do not include step-by-step reasoning.
+
+User template: Article: {article} 
+
+{
+  "category": "Business",
+  "justification": "Discusses short-sellers and Wall Street market movements, focusing on financial performance."
+}
+(latency 1.07s, attempts 1)

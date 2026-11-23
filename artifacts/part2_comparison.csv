@@ -1,0 +1,3 @@
+Method,Training data,Sample size,Accuracy,Avg latency / example (s),Total eval time (s),Cost / resources,Limitations
+"MLP (TfidfVectorizer, stop-word removal)","120,000 labeled articles",200,0.89,7e-05,0.015,Local CPU; free; one-time training,Requires labeled data; ignores word order; no explanations
+"LangChain agent (gpt-oss, zero-shot)",0 labeled examples,200,0.84,0.769,153.8,NRP hosted model; no per-token student charge,Slower; depends on network; may return invalid output
